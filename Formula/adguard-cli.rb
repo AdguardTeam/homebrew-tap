@@ -10,18 +10,18 @@ class AdguardCli < Formula
   # NOTE: AdGuard CLI is not an open-source project; binaries are distributed
   # through GitHub releases and the GitHub repo is used as an issue tracker.
   # --- BEGIN MANAGED ---
-  version "1.5.1"
+  version "1.5.2"
 
-  url "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.1/adguard-cli-1.5.1-macos.tar.gz"
-  sha256 "09821ea8367711888f26d1589ff31df0bc74c0a33d1d1009d6be0d04d9e33aa8"
+  url "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.2/adguard-cli-1.5.2-macos.tar.gz"
+  sha256 "d42cb2e9ba493a8d9b92ea5327227c3c80259a4abbba3a9406f5dddf929294fa"
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.1/adguard-cli-1.5.1-linux-aarch64.tar.gz"
-      sha256 "9bb3ad73cabc7837ed2867dd5ba89cec728d575f72b8a52a321bade5e7d59451"
+      url "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.2/adguard-cli-1.5.2-linux-aarch64.tar.gz"
+      sha256 "3af9f1ef8b3004044f4b537815a4b8785e804011217f2ec17d06580fc50103c6"
     else
-      url "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.1/adguard-cli-1.5.1-linux-x86_64.tar.gz"
-      sha256 "f37556565664cef0e4ad385f8496824aae79f43ac97f0117f23f79d434e83d00"
+      url "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.2/adguard-cli-1.5.2-linux-x86_64.tar.gz"
+      sha256 "2367143a2edb07be5e583869404a6fea790993ac743b62463d1a917d08932592"
     end
   end
   # --- END MANAGED ---
