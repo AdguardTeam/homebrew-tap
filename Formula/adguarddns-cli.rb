@@ -7,22 +7,22 @@ class AdguarddnsCli < Formula
   # schedule (see .github/workflows/update-versions.yml). Do not edit the
   # managed block by hand — run `npm run update-versions` instead.
   # --- BEGIN MANAGED ---
-  version "0.2.1"
+  version "0.2.2"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.1/AdGuardDNSCLI_darwin_arm64.zip"
-      sha256 "630d18d3ad344317086ac2d6f40489c105ae33dcc5ef58795bee9163a61d2de0"
+      url "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.2/AdGuardDNSCLI_darwin_arm64.zip"
+      sha256 "65b82aea210681d4048e0be4fcc1edb8db135d5dba2df09d429b567e6aa7a275"
     else
-      url "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.1/AdGuardDNSCLI_darwin_amd64.zip"
-      sha256 "f88f912bbae147f7f0f59cbf2add1b4edf9b779d2f463f5db54ebcc1058f5e0e"
+      url "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.2/AdGuardDNSCLI_darwin_amd64.zip"
+      sha256 "f2c01ab0aeebf520b279701005fcf6d82a91948f0702272eba0a98a9819c9965"
     end
   elsif Hardware::CPU.arm?
-    url "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.1/AdGuardDNSCLI_linux_arm64.tar.gz"
-    sha256 "ba589b425148e342728e70ddfa8721b0433fd0e423649b8c3f12394fda2a9b8b"
+    url "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.2/AdGuardDNSCLI_linux_arm64.tar.gz"
+    sha256 "1c2cc408abf91b7e5470830e639966148f6068cd26c42fb29423ec3b60d7e568"
   else
-    url "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.1/AdGuardDNSCLI_linux_amd64.tar.gz"
-    sha256 "92d9406e961957b383cc056c821f4c04ae2967715b385b1eb9f71a531e698255"
+    url "https://github.com/AdguardTeam/AdGuardDNSCLI/releases/download/v0.2.2/AdGuardDNSCLI_linux_amd64.tar.gz"
+    sha256 "f4c275beeddef3a7f52c5a32c0f9c9a64c4bd0f079ea287bc40e4109cd714f70"
   end
   # --- END MANAGED ---
 

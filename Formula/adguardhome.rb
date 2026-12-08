@@ -7,22 +7,22 @@ class Adguardhome < Formula
   # schedule (see .github/workflows/update-versions.yml). Do not edit the
   # managed block by hand — run `npm run update-versions` instead.
   # --- BEGIN MANAGED ---
-  version "1.0.1"
+  version "1.0.2"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_darwin_arm64.zip"
-      sha256 "3eff4f8a08e7981a9a92dfb37264386ce49f88cb555a53d4c463decdaf14ceae"
+      url "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_darwin_arm64.zip"
+      sha256 "f812cfa792abbefbd66aca1296e3b971afe6e980e0628bc89a5b046d41e9ca8b"
     else
-      url "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_darwin_amd64.zip"
-      sha256 "831239234c01e1f7f21cdaa36736177ba6f793ea79f23cbab80532dded03bd42"
+      url "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_darwin_amd64.zip"
+      sha256 "51ecd94db5fe05554488c8d5bdb8ac0c98bcb85068914eaf1d9aba29d1ee2f62"
     end
   elsif Hardware::CPU.arm?
-    url "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_arm64.tar.gz"
-    sha256 "65f64d207757b6335a79cae2c4de5576c61d42baefd09486dab4df8102ffd34e"
+    url "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_arm64.tar.gz"
+    sha256 "811d8c8a0ef66cc2950b98b0becf62d2f065b0306d2d8b5fba4f60c763ea0835"
   else
-    url "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_amd64.tar.gz"
-    sha256 "5e5fefff5b3126b38d5669d8a3b60b3f65d5ad94ba7464f84dd9737d8c3cc2f4"
+    url "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_amd64.tar.gz"
+    sha256 "65272303eebdbf85f12a752e3c6e779c2761aa77f98ee03f9ff20134314fec2c"
   end
   # --- END MANAGED ---
 

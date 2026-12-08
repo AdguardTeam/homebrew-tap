@@ -7,22 +7,22 @@ class Dnsproxy < Formula
   # schedule (see .github/workflows/update-versions.yml). Do not edit the
   # managed block by hand — run `npm run update-versions` instead.
   # --- BEGIN MANAGED ---
-  version "0.86.0"
+  version "0.87.1"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.86.0/dnsproxy-darwin-arm64-v0.86.0.tar.gz"
-      sha256 "5964db3a45d39df4e41f74907f50657a80907c514355f9ad75b9666e3431d277"
+      url "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-darwin-arm64-v0.87.1.tar.gz"
+      sha256 "f809f3facd1af317d4a7eaf01f4b40eb28b22695bec792273ec36cebbba520ce"
     else
-      url "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.86.0/dnsproxy-darwin-amd64-v0.86.0.tar.gz"
-      sha256 "14bbc3f9f561d0a2483ce402bc4510767086f0d60bf32d0a4213d53d1538457d"
+      url "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-darwin-amd64-v0.87.1.tar.gz"
+      sha256 "c84fa529996dc0da297790249cf82e720ad96983370b19c92804b4c749834b8c"
     end
   elsif Hardware::CPU.arm?
-    url "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.86.0/dnsproxy-linux-arm64-v0.86.0.tar.gz"
-    sha256 "eda840d39da0c2777ea2431d3d73407e813e3fc0e411bfe256a9fb4b97d08247"
+    url "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-linux-arm64-v0.87.1.tar.gz"
+    sha256 "d4243c1095fc9149037de910c6a2a6a528ae87351d392298d8d96e34c6f5e0ac"
   else
-    url "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.86.0/dnsproxy-linux-amd64-v0.86.0.tar.gz"
-    sha256 "17ac43f76ebfcedf547c663f6f31aa70e68b8eb6fc41d2fc37d3bfe21a2ced66"
+    url "https://github.com/AdguardTeam/dnsproxy/releases/download/v0.87.1/dnsproxy-linux-amd64-v0.87.1.tar.gz"
+    sha256 "44dbf6dd02085f669829072abb8af9c4bcc6a3db4f079e4c102a4b3439b6a1bc"
   end
   # --- END MANAGED ---
 
