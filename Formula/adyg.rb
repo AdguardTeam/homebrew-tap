@@ -7,18 +7,18 @@ class Adyg < Formula
   # schedule (see .github/workflows/update-versions.yml). Do not edit the
   # managed block by hand — run `npm run update-versions` instead.
   # --- BEGIN MANAGED ---
-  version "2.11.1"
+  version "2.11.2"
 
-  url "https://github.com/AdguardTeam/DnsLibs/releases/download/v2.11.1/adyg-v2.11.1-macos-universal.tar.gz"
-  sha256 "a1dd24138e5dc48e1268552fcef9b9e81f36dfb0b1d50ca9302b6271a59b5d16"
+  url "https://github.com/AdguardTeam/DnsLibs/releases/download/v2.11.2/adyg-v2.11.2-macos-universal.tar.gz"
+  sha256 "22022cdd7b13fe30e1381fb60702b5d6e014b14b91ec692ca92c29f29d3784b8"
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/AdguardTeam/DnsLibs/releases/download/v2.11.1/adyg-v2.11.1-linux-aarch64.tar.gz"
-      sha256 "f9dff7a3a415c169daf202d7802cca830050d8f721b1c7005e30693750af8457"
+      url "https://github.com/AdguardTeam/DnsLibs/releases/download/v2.11.2/adyg-v2.11.2-linux-aarch64.tar.gz"
+      sha256 "2d124a6da04c37c265b30d8b66a74d7544cb257a2964d2ec0406a56689e98524"
     else
-      url "https://github.com/AdguardTeam/DnsLibs/releases/download/v2.11.1/adyg-v2.11.1-linux-x86_64.tar.gz"
-      sha256 "457d5a81176598d0818e70ab913ea527c6e4d5f577fb454e1a3981e7fc068eb0"
+      url "https://github.com/AdguardTeam/DnsLibs/releases/download/v2.11.2/adyg-v2.11.2-linux-x86_64.tar.gz"
+      sha256 "120ce3834ea447ca3e5813d77969a4f35ecd8cf6e881632ecc0dd7eb393716c6"
     end
   end
   # --- END MANAGED ---
