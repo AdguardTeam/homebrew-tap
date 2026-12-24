@@ -11,18 +11,18 @@ class AdguardvpnCli < Formula
   # distributed through GitHub releases and the GitHub repo is used as an issue
   # tracker.
   # --- BEGIN MANAGED ---
-  version "1.9.3"
+  version "1.9.4"
 
-  url "https://github.com/AdguardTeam/AdGuardVPNCLI/releases/download/v1.9.3/adguardvpn-cli-1.9.3-macos.tar.gz"
-  sha256 "d8ada275b1ec1bd51c8fc302030330f7313612aa83675fd0018e5eb22a0eec36"
+  url "https://github.com/AdguardTeam/AdGuardVPNCLI/releases/download/v1.9.4/adguardvpn-cli-1.9.4-macos.tar.gz"
+  sha256 "2c3f3faf7375b628d5d4aa9e2c04bdb2b590e4a8c6460b7c5bdd76b9262750d6"
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/AdguardTeam/AdGuardVPNCLI/releases/download/v1.9.3/adguardvpn-cli-1.9.3-linux-aarch64.tar.gz"
-      sha256 "98672fbe6c6f419063eeedd0a78a5c4c8ae661c485d3614f3f4b78848f8a3300"
+      url "https://github.com/AdguardTeam/AdGuardVPNCLI/releases/download/v1.9.4/adguardvpn-cli-1.9.4-linux-aarch64.tar.gz"
+      sha256 "6dd775aa3579f75c0402699facdfec8f274f782f74f9ca51894efdd16af55796"
     else
-      url "https://github.com/AdguardTeam/AdGuardVPNCLI/releases/download/v1.9.3/adguardvpn-cli-1.9.3-linux-x86_64.tar.gz"
-      sha256 "4ef1033eba2dfbfdafd80e6835048aac867a475ad01d11094dd6aefc032d1320"
+      url "https://github.com/AdguardTeam/AdGuardVPNCLI/releases/download/v1.9.4/adguardvpn-cli-1.9.4-linux-x86_64.tar.gz"
+      sha256 "8b10b063fb13104f5eb97abf8df872d47818db8febe2553c439e3da195446f1a"
     end
   end
   # --- END MANAGED ---
